@@ -1,0 +1,223 @@
+{
+  "collections": [
+    {
+      "id": "retratos",
+      "title": "Retratos",
+      "description": "Expressao, gesto e silencio em retratos com luz natural.",
+      "photos": [
+        {
+          "id": "retratos-01",
+          "src": "https://picsum.photos/seed/jeff-retratos-01/1600/1067",
+          "alt": "Mulher sentada perto da janela com luz lateral suave",
+          "width": 1600,
+          "height": 1067,
+          "year": 2025,
+          "location": "Sao Paulo, SP"
+        },
+        {
+          "id": "retratos-02",
+          "src": "https://picsum.photos/seed/jeff-retratos-02/1067/1600",
+          "alt": "Homem de perfil com fundo escuro e olhar para baixo",
+          "width": 1067,
+          "height": 1600,
+          "year": 2024,
+          "location": "Santos, SP"
+        },
+        {
+          "id": "retratos-03",
+          "src": "https://picsum.photos/seed/jeff-retratos-03/1400/1400",
+          "alt": "Close no rosto com sombras de folhas no rosto",
+          "width": 1400,
+          "height": 1400,
+          "title": "Luz de tarde"
+        },
+        {
+          "id": "retratos-04",
+          "src": "https://picsum.photos/seed/jeff-retratos-04/1600/1067",
+          "alt": "Casal abracado diante de parede clara",
+          "width": 1600,
+          "height": 1067,
+          "year": 2023,
+          "location": "Campinas, SP"
+        },
+        {
+          "id": "retratos-05",
+          "src": "https://picsum.photos/seed/jeff-retratos-05/1067/1600",
+          "alt": "Retrato vertical de adolescente em rua vazia",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "id": "retratos-06",
+          "src": "https://picsum.photos/seed/jeff-retratos-06/1400/1400",
+          "alt": "Pessoa com camisa branca olhando direto para a camera",
+          "width": 1400,
+          "height": 1400,
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "id": "urbano",
+      "title": "Urbano",
+      "description": "Ritmo de cidade, linhas, concreto e movimento cotidiano.",
+      "photos": [
+        {
+          "id": "urbano-01",
+          "src": "https://picsum.photos/seed/jeff-urbano-01/1600/1067",
+          "alt": "Avenida com carros passando sob viaduto ao entardecer",
+          "width": 1600,
+          "height": 1067,
+          "location": "Rio de Janeiro, RJ"
+        },
+        {
+          "id": "urbano-02",
+          "src": "https://picsum.photos/seed/jeff-urbano-02/1067/1600",
+          "alt": "Predios altos vistos de baixo com ceu entre as fachadas",
+          "width": 1067,
+          "height": 1600,
+          "year": 2024
+        },
+        {
+          "id": "urbano-03",
+          "src": "https://picsum.photos/seed/jeff-urbano-03/1400/1400",
+          "alt": "Faixa de pedestres vazia com reflexo de chuva no asfalto",
+          "width": 1400,
+          "height": 1400,
+          "title": "Depois da chuva"
+        },
+        {
+          "id": "urbano-04",
+          "src": "https://picsum.photos/seed/jeff-urbano-04/1600/1067",
+          "alt": "Onibus vermelho cruzando esquina com pessoas no ponto",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "id": "urbano-05",
+          "src": "https://picsum.photos/seed/jeff-urbano-05/1067/1600",
+          "alt": "Escadaria estreita entre paredes com grafite colorido",
+          "width": 1067,
+          "height": 1600,
+          "location": "Belo Horizonte, MG"
+        },
+        {
+          "id": "urbano-06",
+          "src": "https://picsum.photos/seed/jeff-urbano-06/1400/1400",
+          "alt": "Placa de neon refletida em vitrine de loja fechada",
+          "width": 1400,
+          "height": 1400,
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "id": "natureza",
+      "title": "Natureza",
+      "description": "Texturas organicas, vento e luz em paisagens abertas.",
+      "photos": [
+        {
+          "id": "natureza-01",
+          "src": "https://picsum.photos/seed/jeff-natureza-01/1600/1067",
+          "alt": "Montanhas ao fundo com neblina leve no amanhecer",
+          "width": 1600,
+          "height": 1067,
+          "location": "Serra da Mantiqueira"
+        },
+        {
+          "id": "natureza-02",
+          "src": "https://picsum.photos/seed/jeff-natureza-02/1067/1600",
+          "alt": "Tronco de arvore com musgo em floresta umida",
+          "width": 1067,
+          "height": 1600,
+          "title": "Verde fechado"
+        },
+        {
+          "id": "natureza-03",
+          "src": "https://picsum.photos/seed/jeff-natureza-03/1400/1400",
+          "alt": "Pedras molhadas com agua correndo em riacho raso",
+          "width": 1400,
+          "height": 1400,
+          "year": 2025
+        },
+        {
+          "id": "natureza-04",
+          "src": "https://picsum.photos/seed/jeff-natureza-04/1600/1067",
+          "alt": "Campo aberto com capim alto iluminado pelo sol baixo",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "id": "natureza-05",
+          "src": "https://picsum.photos/seed/jeff-natureza-05/1067/1600",
+          "alt": "Queda d agua em paredao de pedra coberto por vegetacao",
+          "width": 1067,
+          "height": 1600,
+          "location": "Parana"
+        },
+        {
+          "id": "natureza-06",
+          "src": "https://picsum.photos/seed/jeff-natureza-06/1400/1400",
+          "alt": "Mar calmo com horizonte limpo e nuvens espalhadas",
+          "width": 1400,
+          "height": 1400,
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "id": "viagens",
+      "title": "Viagens",
+      "description": "Recortes de estrada, encontro e descoberta em diferentes lugares.",
+      "photos": [
+        {
+          "id": "viagens-01",
+          "src": "https://picsum.photos/seed/jeff-viagens-01/1600/1067",
+          "alt": "Estrada longa cortando planicie seca com ceu amplo",
+          "width": 1600,
+          "height": 1067,
+          "year": 2022
+        },
+        {
+          "id": "viagens-02",
+          "src": "https://picsum.photos/seed/jeff-viagens-02/1067/1600",
+          "alt": "Jovem com mochila parada em plataforma de trem",
+          "width": 1067,
+          "height": 1600,
+          "location": "Lisboa"
+        },
+        {
+          "id": "viagens-03",
+          "src": "https://picsum.photos/seed/jeff-viagens-03/1400/1400",
+          "alt": "Mesa de cafe com mapa dobrado e caderno aberto",
+          "width": 1400,
+          "height": 1400,
+          "title": "Intervalo"
+        },
+        {
+          "id": "viagens-04",
+          "src": "https://picsum.photos/seed/jeff-viagens-04/1600/1067",
+          "alt": "Barcos pequenos ancorados em porto ao final do dia",
+          "width": 1600,
+          "height": 1067,
+          "location": "Paraty, RJ"
+        },
+        {
+          "id": "viagens-05",
+          "src": "https://picsum.photos/seed/jeff-viagens-05/1067/1600",
+          "alt": "Rua estreita de pedra com fachadas antigas e janelas abertas",
+          "width": 1067,
+          "height": 1600,
+          "year": 2021
+        },
+        {
+          "id": "viagens-06",
+          "src": "https://picsum.photos/seed/jeff-viagens-06/1400/1400",
+          "alt": "Mao segurando bilhete de papel diante de janela de aviao",
+          "width": 1400,
+          "height": 1400
+        }
+      ]
+    }
+  ]
+}

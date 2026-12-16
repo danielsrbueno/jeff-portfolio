@@ -1,0 +1,48 @@
+import Link from "next/link";
+import { MobileMenu } from "@/components/mobile-menu";
+import { NavLink } from "@/components/nav-link";
+
+interface SiteHeaderProps {
+  name: string;
+}
+
+const navItems = [
+  { href: "/", label: "Trabalhos" },
+  { href: "/sobre", label: "Sobre" },
+  { href: "/contato", label: "Contato" },
+];
+
+export function SiteHeader({ name }: SiteHeaderProps) {
+  return (
+    <header className="border-b border-[var(--color-border)]">
+      <div className="container-layout relative flex items-center justify-between py-6">
+        <Link
+          href="/"
+          className="font-display text-2xl leading-none tracking-tight text-[var(--color-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]"
+        >
+          {name}
+        </Link>
+
+        <nav aria-label="Menu principal" className="hidden md:block">
+          <ul className="flex items-center gap-4 text-sm uppercase tracking-[0.16em]">
+            {navItems.map((item, index) => (
+              <li key={item.href} className="flex items-center gap-4">
+                <NavLink href={item.href} label={item.label} />
+                {index < navItems.length - 1 ? (
+                  <span
+                    aria-hidden="true"
+                    className="text-[var(--color-text-muted)]"
+                  >
+                    ·
+                  </span>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <MobileMenu />
+      </div>
+    </header>
+  );
+}
