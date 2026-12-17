@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import AnimatedContent from "@/components/animated-content";
 import { getSiteData } from "@/lib/site";
 
 const site = getSiteData();
@@ -23,19 +24,21 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <article className="grid gap-10 md:grid-cols-[minmax(280px,420px)_1fr] md:gap-14 lg:gap-20">
-      <div className="md:sticky md:top-8 md:self-start">
-        <Image
-          src={site.about.portrait.src}
-          alt={site.about.portrait.alt}
-          width={site.about.portrait.width}
-          height={site.about.portrait.height}
-          priority
-          sizes="(max-width: 767px) 100vw, 38vw"
-          className="h-auto w-full rounded-sm"
-        />
-      </div>
+      <AnimatedContent duration={1.2}>
+        <div className="md:sticky md:top-8 md:self-start">
+          <Image
+            src={site.about.portrait.src}
+            alt={site.about.portrait.alt}
+            width={site.about.portrait.width}
+            height={site.about.portrait.height}
+            priority
+            sizes="(max-width: 767px) 100vw, 38vw"
+            className="h-auto w-full rounded-sm"
+          />
+        </div>
+      </AnimatedContent>
 
-      <div className="space-y-8">
+      <AnimatedContent delay={0.2} duration={1.2} className="space-y-8">
         <header className="space-y-4">
           <h1 className="font-display text-4xl leading-tight tracking-tight md:text-5xl">
             {site.about.headline}
@@ -71,7 +74,7 @@ export default function AboutPage() {
         >
           Ir para contato
         </Link>
-      </div>
+      </AnimatedContent>
     </article>
   );
 }

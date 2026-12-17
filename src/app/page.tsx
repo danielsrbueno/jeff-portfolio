@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AnimatedContent from "@/components/animated-content";
 import { PhotoGrid } from "@/components/photo-grid";
 import { getSiteData } from "@/lib/site";
 import { getCollections } from "@/lib/works";
@@ -24,8 +25,8 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <div className="space-y-14 md:space-y-20">
-      <section className="max-w-4xl space-y-6">
-        <h1 className="font-display text-4xl leading-tight tracking-tight text-[var(--color-text)] md:text-6xl">
+      <AnimatedContent duration={1.2} className="max-w-4xl space-y-6">
+        <h1 className="font-display text-4xl leading-tight tracking-tight text-[var(--color-text)] md:text-6xl italic">
           {site.name}
         </h1>
         <p className="max-w-2xl text-lg leading-relaxed text-[var(--color-text-muted)]">
@@ -46,14 +47,15 @@ export default function Home() {
             ))}
           </ul>
         </nav>
-      </section>
+      </AnimatedContent>
 
       {collections.map((collection, index) => (
-        <PhotoGrid
-          key={collection.id}
-          collection={collection}
-          priorityCount={index === 0 ? 3 : 0}
-        />
+        <AnimatedContent delay={0.4} duration={1.2} key={collection.id}>
+          <PhotoGrid
+            collection={collection}
+            priorityCount={index === 0 ? 3 : 0}
+          />
+        </AnimatedContent>
       ))}
     </div>
   );
