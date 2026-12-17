@@ -1,21 +1,22 @@
 import type { Metadata } from "next";
-import { Instrument_Sans, Playfair_Display } from "next/font/google";
+import { Poppins, Noto_Serif } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getSiteData } from "@/lib/site";
 import "./globals.css";
 
-const displayFont = Playfair_Display({
+const displayFont = Noto_Serif({
   variable: "--font-display",
   subsets: ["latin"],
   display: "swap",
   weight: ["500", "600", "700"],
 });
 
-const bodyFont = Instrument_Sans({
+const bodyFont = Poppins({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
+  weight: ["500", "600", "700"],
 });
 
 const site = getSiteData();
