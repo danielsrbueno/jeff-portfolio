@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Poppins, Noto_Serif } from "next/font/google";
+import { Noto_Serif, Poppins } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { getSiteData } from "@/lib/site";
