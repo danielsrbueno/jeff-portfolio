@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { PhotoCard } from "@/components/photo-card";
 import type { Photo } from "@/types/portfolio";
 
@@ -18,6 +19,7 @@ export function Lightbox({ photos, priorityCount = 0 }: LightboxProps) {
 
   const activePhoto = activeIndex === null ? null : photos[activeIndex];
   const isOpen = activePhoto !== null;
+  const portalTarget = typeof document !== "undefined" ? document.body : null;
 
   const goToPrevious = useCallback(() => {
     setActiveIndex((current) => {
@@ -106,6 +108,19 @@ export function Lightbox({ photos, priorityCount = 0 }: LightboxProps) {
     };
   }, [closeLightbox, dialogId, goToNext, goToPrevious, isOpen]);
 
+  useEffect(() => {
+    if (!isOpen) {
+      return;
+    }
+
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [isOpen]);
+
   return (
     <>
       <div className="columns-1 gap-4 md:columns-2 xl:columns-3">
@@ -120,72 +135,73 @@ export function Lightbox({ photos, priorityCount = 0 }: LightboxProps) {
         ))}
       </div>
 
-      {isOpen ? (
-        <div className="fixed inset-0 z-50 bg-black/90 p-4">
-          <button
-            type="button"
-            aria-label="Fechar visualizacao ampliada"
-            className="absolute inset-0 cursor-default"
-            onClick={closeLightbox}
-          />
-
-          <div
-            id={dialogId}
-            role="dialog"
-            aria-modal="true"
-            aria-label="Visualizacao ampliada da foto"
-            className="relative mx-auto flex h-full max-w-6xl flex-col justify-center"
-          >
-            <div className="mb-3 flex items-center justify-between">
-              <p className="text-sm text-white/80">
-                {activeIndex !== null ? activeIndex + 1 : 0} / {photos.length}
-              </p>
+      {isOpen && portalTarget
+        ? createPortal(
+            <div className="fixed inset-0 z-[100] overflow-hidden bg-black/90">
               <button
                 type="button"
-                ref={closeButtonRef}
-                className="h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                aria-label="Fechar visualizacao ampliada"
+                className="absolute inset-0"
                 onClick={closeLightbox}
-              >
-                Fechar
-              </button>
-            </div>
+              />
 
-            {activePhoto ? (
-              <figure className="relative flex flex-col items-center gap-4">
-                <Image
-                  src={activePhoto.src}
-                  alt={activePhoto.alt}
-                  width={activePhoto.width}
-                  height={activePhoto.height}
-                  sizes="100vw"
-                  className="max-h-[78vh] w-auto max-w-full object-contain"
-                  priority
-                />
-                <figcaption className="text-center text-sm text-white/80">
-                  {activePhoto.alt}
-                </figcaption>
-              </figure>
-            ) : null}
+              <div
+                id={dialogId}
+                role="dialog"
+                aria-modal="true"
+                aria-label="Visualizacao ampliada da foto"
+                className="relative mx-auto h-dvh w-full max-w-6xl"
+              >
+                <p className="absolute left-6 top-6 z-10 text-sm text-white/80">
+                  {activeIndex !== null ? activeIndex + 1 : 0} / {photos.length}
+                </p>
 
-            <div className="mt-4 flex items-center justify-between">
-              <button
-                type="button"
-                className="h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-                onClick={goToPrevious}
-              >
-                Anterior
-              </button>
-              <button
-                type="button"
-                className="h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
-                onClick={goToNext}
-              >
-                Proxima
-              </button>
-            </div>
-          </div>
-        </div>
-      ) : null}
+                <button
+                  type="button"
+                  ref={closeButtonRef}
+                  className="absolute right-6 top-6 z-10 h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                  onClick={closeLightbox}
+                >
+                  Fechar
+                </button>
+
+                <button
+                  type="button"
+                  className="absolute bottom-6 left-6 z-10 h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                  onClick={goToPrevious}
+                >
+                  Anterior
+                </button>
+
+                <button
+                  type="button"
+                  className="absolute bottom-6 right-6 z-10 h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                  onClick={goToNext}
+                >
+                  Proxima
+                </button>
+
+                {activePhoto ? (
+                  <figure className="flex h-full flex-col items-center justify-center gap-4 px-2 pb-20 pt-16">
+                    <Image
+                      src={activePhoto.src}
+                      alt={activePhoto.alt}
+                      width={activePhoto.width}
+                      height={activePhoto.height}
+                      sizes="100vw"
+                      className="max-h-[78vh] w-auto max-w-full object-contain"
+                      priority
+                    />
+                    <figcaption className="text-center text-sm text-white/80">
+                      {activePhoto.alt}
+                    </figcaption>
+                  </figure>
+                ) : null}
+              </div>
+            </div>,
+            portalTarget,
+          )
+        : null}
     </>
   );
 }
