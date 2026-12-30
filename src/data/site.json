@@ -2,7 +2,7 @@
   "name": "Jefferson Bueno",
   "tagline": "TODO: frase curta de posicionamento",
   "seo": {
-    "title": "Jefferson Bueno | Fotografia",
+    "title": "Jefferson Bueno",
     "description": "TODO: descricao de ate 160 caracteres",
     "url": "https://TODO-dominio.com.br"
   },
@@ -28,12 +28,12 @@
   },
   "contact": {
     "instagram": {
-      "handle": "TODO_usuario",
-      "url": "https://instagram.com/TODO_usuario"
+      "handle": "jeff.bueno.fotografo",
+      "url": "https://instagram.com/jeff.bueno.fotografo"
     },
     "whatsapp": {
-      "number": "55TODO",
-      "message": "Ola! Vi seu portfolio e gostaria de conversar."
+      "number": "5511973541994",
+      "message": "Olá! Vi seu portfólio e gostaria de conversar."
     }
   }
 }
