@@ -3,11 +3,11 @@
     {
       "id": "retratos",
       "title": "Retratos",
-      "description": "Expressao, gesto e silencio em retratos com luz natural.",
+      "description": "Expressão, gesto e silêncio em retratos com luz natural.",
       "photos": [
         {
           "id": "retratos-01",
-          "src": "https://picsum.photos/seed/jeff-retratos-01/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659620/IMG_8796.jpg",
           "alt": "Mulher sentada perto da janela com luz lateral suave",
           "width": 1600,
           "height": 1067,
@@ -16,7 +16,7 @@
         },
         {
           "id": "retratos-02",
-          "src": "https://picsum.photos/seed/jeff-retratos-02/1067/1600",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659621/IMG_8955.jpg",
           "alt": "Homem de perfil com fundo escuro e olhar para baixo",
           "width": 1067,
           "height": 1600,
@@ -25,7 +25,7 @@
         },
         {
           "id": "retratos-03",
-          "src": "https://picsum.photos/seed/jeff-retratos-03/1400/1400",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9591.jpg",
           "alt": "Close no rosto com sombras de folhas no rosto",
           "width": 1400,
           "height": 1400,
@@ -33,7 +33,7 @@
         },
         {
           "id": "retratos-04",
-          "src": "https://picsum.photos/seed/jeff-retratos-04/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659621/IMG_8927.jpg",
           "alt": "Casal abracado diante de parede clara",
           "width": 1600,
           "height": 1067,
@@ -42,14 +42,14 @@
         },
         {
           "id": "retratos-05",
-          "src": "https://picsum.photos/seed/jeff-retratos-05/1067/1600",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9700.jpg",
           "alt": "Retrato vertical de adolescente em rua vazia",
           "width": 1067,
           "height": 1600
         },
         {
           "id": "retratos-06",
-          "src": "https://picsum.photos/seed/jeff-retratos-06/1400/1400",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9771.jpg",
           "alt": "Pessoa com camisa branca olhando direto para a camera",
           "width": 1400,
           "height": 1400,
@@ -64,7 +64,7 @@
       "photos": [
         {
           "id": "urbano-01",
-          "src": "https://picsum.photos/seed/jeff-urbano-01/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659209/IMG_9780.jpg",
           "alt": "Avenida com carros passando sob viaduto ao entardecer",
           "width": 1600,
           "height": 1067,
@@ -72,7 +72,7 @@
         },
         {
           "id": "urbano-02",
-          "src": "https://picsum.photos/seed/jeff-urbano-02/1067/1600",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9781.jpg",
           "alt": "Predios altos vistos de baixo com ceu entre as fachadas",
           "width": 1067,
           "height": 1600,
@@ -80,7 +80,7 @@
         },
         {
           "id": "urbano-03",
-          "src": "https://picsum.photos/seed/jeff-urbano-03/1400/1400",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9797.jpg",
           "alt": "Faixa de pedestres vazia com reflexo de chuva no asfalto",
           "width": 1400,
           "height": 1400,
@@ -88,22 +88,22 @@
         },
         {
           "id": "urbano-04",
-          "src": "https://picsum.photos/seed/jeff-urbano-04/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9783.jpg",
           "alt": "Onibus vermelho cruzando esquina com pessoas no ponto",
           "width": 1600,
           "height": 1067
         },
         {
           "id": "urbano-05",
-          "src": "https://picsum.photos/seed/jeff-urbano-05/1067/1600",
-          "alt": "Escadaria estreita entre paredes com grafite colorido",
-          "width": 1067,
-          "height": 1600,
-          "location": "Belo Horizonte, MG"
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9791.jpg",
+          "alt": "Placa de neon refletida em vitrine de loja fechada",
+          "width": 1400,
+          "height": 1400,
+          "year": 2023
         },
         {
           "id": "urbano-06",
-          "src": "https://picsum.photos/seed/jeff-urbano-06/1400/1400",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9793.jpg",
           "alt": "Placa de neon refletida em vitrine de loja fechada",
           "width": 1400,
           "height": 1400,
@@ -112,67 +112,51 @@
       ]
     },
     {
-      "id": "natureza",
-      "title": "Natureza",
-      "description": "Texturas organicas, vento e luz em paisagens abertas.",
+      "id": "casamento",
+      "title": "Casamento",
+      "description": "Texturas orgânicas, vento e luz em paisagens abertas.",
       "photos": [
         {
-          "id": "natureza-01",
-          "src": "https://picsum.photos/seed/jeff-natureza-01/1600/1067",
+          "id": "casamento-01",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/IMG_9751.jpg",
           "alt": "Montanhas ao fundo com neblina leve no amanhecer",
           "width": 1600,
           "height": 1067,
           "location": "Serra da Mantiqueira"
         },
         {
-          "id": "natureza-02",
-          "src": "https://picsum.photos/seed/jeff-natureza-02/1067/1600",
+          "id": "casamento-02",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_f20c0b27.jpg",
           "alt": "Tronco de arvore com musgo em floresta umida",
           "width": 1067,
           "height": 1600,
           "title": "Verde fechado"
         },
         {
-          "id": "natureza-03",
-          "src": "https://picsum.photos/seed/jeff-natureza-03/1400/1400",
+          "id": "casamento-03",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_83323dda.jpg",
           "alt": "Pedras molhadas com agua correndo em riacho raso",
           "width": 1400,
           "height": 1400,
           "year": 2025
         },
         {
-          "id": "natureza-04",
-          "src": "https://picsum.photos/seed/jeff-natureza-04/1600/1067",
+          "id": "casamento-04",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_ecbfa631.jpg",
           "alt": "Campo aberto com capim alto iluminado pelo sol baixo",
           "width": 1600,
           "height": 1067
-        },
-        {
-          "id": "natureza-05",
-          "src": "https://picsum.photos/seed/jeff-natureza-05/1067/1600",
-          "alt": "Queda d agua em paredao de pedra coberto por vegetacao",
-          "width": 1067,
-          "height": 1600,
-          "location": "Parana"
-        },
-        {
-          "id": "natureza-06",
-          "src": "https://picsum.photos/seed/jeff-natureza-06/1400/1400",
-          "alt": "Mar calmo com horizonte limpo e nuvens espalhadas",
-          "width": 1400,
-          "height": 1400,
-          "year": 2024
         }
       ]
     },
     {
-      "id": "viagens",
-      "title": "Viagens",
+      "id": "esportes",
+      "title": "Esportes",
       "description": "Recortes de estrada, encontro e descoberta em diferentes lugares.",
       "photos": [
         {
           "id": "viagens-01",
-          "src": "https://picsum.photos/seed/jeff-viagens-01/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_8007.jpg",
           "alt": "Estrada longa cortando planicie seca com ceu amplo",
           "width": 1600,
           "height": 1067,
@@ -180,7 +164,7 @@
         },
         {
           "id": "viagens-02",
-          "src": "https://picsum.photos/seed/jeff-viagens-02/1067/1600",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660004/IMG_7805.jpg",
           "alt": "Jovem com mochila parada em plataforma de trem",
           "width": 1067,
           "height": 1600,
@@ -188,7 +172,7 @@
         },
         {
           "id": "viagens-03",
-          "src": "https://picsum.photos/seed/jeff-viagens-03/1400/1400",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660004/IMG_7947.jpg",
           "alt": "Mesa de cafe com mapa dobrado e caderno aberto",
           "width": 1400,
           "height": 1400,
@@ -196,7 +180,7 @@
         },
         {
           "id": "viagens-04",
-          "src": "https://picsum.photos/seed/jeff-viagens-04/1600/1067",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_7957.jpg",
           "alt": "Barcos pequenos ancorados em porto ao final do dia",
           "width": 1600,
           "height": 1067,
@@ -204,18 +188,11 @@
         },
         {
           "id": "viagens-05",
-          "src": "https://picsum.photos/seed/jeff-viagens-05/1067/1600",
+          "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_7959.jpg",
           "alt": "Rua estreita de pedra com fachadas antigas e janelas abertas",
           "width": 1067,
           "height": 1600,
           "year": 2021
-        },
-        {
-          "id": "viagens-06",
-          "src": "https://picsum.photos/seed/jeff-viagens-06/1400/1400",
-          "alt": "Mao segurando bilhete de papel diante de janela de aviao",
-          "width": 1400,
-          "height": 1400
         }
       ]
     }
