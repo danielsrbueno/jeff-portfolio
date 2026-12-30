@@ -7,12 +7,10 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "picsum.photos",
       },
-      // TODO: add the production image host used by Jeff's real portfolio photos.
-      // Example:
-      // {
-      //   protocol: "https",
-      //   hostname: "images.example-cdn.com",
-      // },
+      {
+        protocol: "https",
+        hostname: "res.cloudinary.com",
+      },
     ],
   },
 };
