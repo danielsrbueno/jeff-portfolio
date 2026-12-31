@@ -12,14 +12,14 @@ const navItems = [
 
 export function SiteHeader() {
   return (
-    <header className="border-b border-[var(--color-border)]">
+    <header className="border-b border-[var(--color-border)] fixed top-0 z-10 w-full bg-background">
       <AnimatedContent duration={1} direction="vertical" reverse>
         <div className="container-layout relative flex items-center justify-between py-6">
           <Link
             href="/"
             className="font-display text-2xl leading-none tracking-tight text-[var(--color-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] italic"
           >
-              <Image className="max-h-20 max-w-20" src={"signature/abbreviation.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>    
+              <Image className="max-h-16 max-w-16" src={"signature/abbreviation.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>    
           </Link>
 
           <nav aria-label="Menu principal" className="hidden md:block">
