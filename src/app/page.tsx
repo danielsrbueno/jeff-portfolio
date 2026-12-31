@@ -57,7 +57,7 @@ export default function Home() {
       >
         <h1 className="font-display leading-tight tracking-tight text-[var(--color-text)]">
           <Image
-            className="max-h-20 max-w-sm max-[460px]:w-full"
+            className="max-h-20 max-w-sm max-[460px]:w-9/10"
             src={"signature/completed.svg"}
             alt="Assinatura Jefferson Bueno"
             width={1600}
