@@ -60,7 +60,7 @@ export default function RootLayout({
           Pular para o conteudo principal
         </a>
         <SiteHeader />
-        <main id="main-content" className="container-layout py-10 md:py-14">
+        <main id="main-content" className="container-layout py-10 md:py-14 mt-26">
           {children}
         </main>
         <SiteFooter site={site} />
