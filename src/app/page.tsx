@@ -14,7 +14,6 @@ const motionItems = collections
   .slice(0, 20);
 
 export const metadata: Metadata = {
-  title: "Trabalhos",
   description: site.seo.description,
   openGraph: {
     title: `${site.name} | Trabalhos`,
