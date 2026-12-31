@@ -19,17 +19,15 @@ export function SiteFooter({ site }: SiteFooterProps) {
   return (
     <footer className="mt-20 border-t border-[var(--color-border)]">
       <div className="container-layout flex flex-col gap-5 py-8 text-sm md:flex-row md:items-center md:justify-between">
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="flex flex-wrap items-center gap-8">
           <SocialLink
             kind="instagram"
             href={instagramUrl}
-            label="Instagram"
             value={formatInstagramHandle(site.contact.instagram.handle)}
           />
           <SocialLink
             kind="whatsapp"
             href={whatsappUrl}
-            label="WhatsApp"
             value={formatWhatsAppNumber(site.contact.whatsapp.number)}
           />
         </div>

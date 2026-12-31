@@ -6,7 +6,7 @@ type SocialKind = "instagram" | "whatsapp";
 interface SocialLinkProps {
   kind: SocialKind;
   href: string;
-  label: string;
+  label?: string;
   value: string;
   size?: "default" | "large";
 }
@@ -52,7 +52,7 @@ export function SocialLink({
         className={
           size === "large"
             ? "font-medium text-[var(--color-text-muted)] group-hover:text-[var(--color-text)]"
-            : "text-[var(--color-text-muted)]"
+            : "text-[var(--color-text-muted)] -ml-3"
         }
       >
         {value}
