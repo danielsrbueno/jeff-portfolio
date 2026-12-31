@@ -13,7 +13,7 @@ export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="md:hidden">
+    <div className="md:hidden z-10">
       <button
         type="button"
         aria-expanded={isOpen}
@@ -27,7 +27,7 @@ export function MobileMenu() {
         <nav
           id="mobile-navigation"
           aria-label="Menu principal"
-          className="absolute left-0 right-0 top-full mt-3 border-y border-[var(--color-border)] bg-[var(--color-background)] px-6 py-5"
+          className="absolute left-0 right-0 top-full border-y border-[var(--color-border)] bg-[var(--color-background)] px-6 py-5"
         >
           <ul className="flex flex-col gap-4 text-base">
             {navItems.map((item) => (
