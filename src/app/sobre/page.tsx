@@ -28,7 +28,7 @@ export default function AboutPage() {
         <div className="md:sticky md:top-8 md:self-start">
           <Image
             src={site.about.portrait.src}
-            alt={site.about.portrait.alt}
+            alt=""
             width={site.about.portrait.width}
             height={site.about.portrait.height}
             priority
@@ -40,7 +40,7 @@ export default function AboutPage() {
 
       <AnimatedContent delay={0.2} duration={1.2} className="space-y-8">
         <header className="space-y-4">
-          <h1 className="font-display text-4xl leading-tight tracking-tight md:text-5xl">
+          <h1 className="font-display text-4xl leading-tight tracking-tight md:text-5xl italic font-semibold">
             {site.about.headline}
           </h1>
         </header>

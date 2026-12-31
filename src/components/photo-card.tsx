@@ -13,11 +13,11 @@ export function PhotoCard({ photo, priority = false, onOpen }: PhotoCardProps) {
       type="button"
       className="group block w-full overflow-hidden rounded-sm bg-[var(--color-surface)] text-left"
       onClick={onOpen}
-      aria-label={`Abrir foto: ${photo.alt}`}
+      aria-label={`Abrir foto ${photo.id}`}
     >
       <Image
         src={photo.src}
-        alt={photo.alt}
+        alt=""
         width={photo.width}
         height={photo.height}
         priority={priority}
