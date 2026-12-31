@@ -23,7 +23,7 @@ export function PhotoCard({ photo, priority = false, onOpen }: PhotoCardProps) {
         priority={priority}
         loading={priority ? undefined : "lazy"}
         sizes="(max-width: 767px) 100vw, (max-width: 1279px) 50vw, 33vw"
-        className="h-auto w-full transition duration-300 group-hover:scale-[1.01] motion-reduce:transition-none"
+        className="h-auto w-full transition duration-300 group-hover:scale-[1.01] motion-reduce:transition-none cursor-pointer"
       />
     </button>
   );
