@@ -56,7 +56,7 @@ export default function Home() {
         className="max-w-md space-y-6 absolute top-[60dvh] left-8 md:left-12 xl:left-48"
       >
         <h1 className="font-display leading-tight tracking-tight text-[var(--color-text)]">
-          <Image className="max-h-20 max-w-sm" src={"signature/completed.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>   
+          <Image className="max-h-20 max-w-sm max-[460px]:w-full" src={"signature/completed.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>   
         </h1>
         <p className="max-w-2xl text-lg leading-relaxed text-taupe-800 font-semibold">
           {site.tagline}
