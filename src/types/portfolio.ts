@@ -21,7 +21,6 @@ export interface WorksData {
 
 export interface Highlight {
   label: string;
-  value: string;
 }
 
 export interface Portrait {
