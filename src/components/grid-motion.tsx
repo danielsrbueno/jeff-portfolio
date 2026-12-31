@@ -11,7 +11,7 @@ import {
   useState,
 } from "react";
 
-export type GridMotionItem = ReactNode | { src: string; alt?: string };
+export type GridMotionItem = ReactNode | { src: string };
 
 export type GridMotionDirection = "alternate" | "left" | "right";
 
@@ -40,7 +40,7 @@ export type GridMotionProps = {
 type TileData =
   | { kind: "empty" }
   | { kind: "node"; node: ReactNode }
-  | { kind: "image"; src: string; alt: string }
+  | { kind: "image"; src: string }
   | { kind: "text"; text: string };
 
 type Motion = {
@@ -113,11 +113,11 @@ const toTile = (item: GridMotionItem): TileData => {
     "src" in item &&
     typeof item.src === "string"
   ) {
-    return { kind: "image", src: item.src, alt: item.alt ?? "" };
+    return { kind: "image", src: item.src };
   }
   const text = String(item).trim();
   return IMAGE.test(text)
-    ? { kind: "image", src: text, alt: "" }
+    ? { kind: "image", src: text }
     : { kind: "text", text };
 };
 
@@ -129,7 +129,7 @@ const Tile = ({ tile, gray }: { tile: TileData; gray: boolean }) => (
       <Image
         className={IMG}
         src={tile.src}
-        alt={tile.alt}
+        alt=""
         fill
         sizes="(max-width: 768px) 40vw, 22vw"
         draggable={false}

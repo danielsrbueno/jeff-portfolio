@@ -178,24 +178,21 @@ export function Lightbox({ photos, priorityCount = 0 }: LightboxProps) {
                   className="absolute bottom-6 right-6 z-10 h-11 min-w-11 rounded-full border border-white/40 px-4 text-sm text-white hover:border-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                   onClick={goToNext}
                 >
-                  Proxima
+                  Próxima
                 </button>
 
                 {activePhoto ? (
-                  <figure className="flex h-full flex-col items-center justify-center gap-4 px-2 pb-20 pt-16">
+                  <div className="flex h-full items-center justify-center px-2 pb-20 pt-16">
                     <Image
                       src={activePhoto.src}
-                      alt={activePhoto.alt}
+                      alt=""
                       width={activePhoto.width}
                       height={activePhoto.height}
                       sizes="100vw"
                       className="max-h-[78vh] w-auto max-w-full object-contain"
                       priority
                     />
-                    <figcaption className="text-center text-sm text-white/80">
-                      {activePhoto.alt}
-                    </figcaption>
-                  </figure>
+                  </div>
                 ) : null}
               </div>
             </div>,

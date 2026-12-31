@@ -1,13 +1,13 @@
 {
   "name": "Jefferson Bueno",
-  "tagline": "TODO: frase curta de posicionamento",
+  "tagline": "Transformando momentos em imagens que contam histórias e eternizam emoções.",
   "seo": {
     "title": "Jefferson Bueno",
-    "description": "TODO: descricao de ate 160 caracteres",
-    "url": "https://TODO-dominio.com.br"
+    "description": "Fotografia profissional com sensibilidade e criatividade para registrar momentos especiais, contar histórias e eternizar emoções. Conheça o portfólio e os trabalhos fotográficos de Jefferson Bueno, com imagens que valorizam cada detalhe e transformam momentos em memórias inesquecíveis.",
+    "url": "https://jeff.danbueno.com"
   },
   "about": {
-    "headline": "TODO: titulo da pagina Sobre",
+    "headline": "Um pouco sobre mim...",
     "paragraphs": [
       "TODO: paragrafo 1",
       "TODO: paragrafo 2",
@@ -15,14 +15,12 @@
     ],
     "portrait": {
       "src": "https://picsum.photos/seed/jeff-portrait/1200/1500",
-      "alt": "Retrato do fotografo",
       "width": 1200,
       "height": 1500
     },
     "highlights": [
       {
-        "label": "Anos de experiencia",
-        "value": "TODO"
+        "label": "Anos de experiência"
       }
     ]
   },

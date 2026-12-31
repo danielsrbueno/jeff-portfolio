@@ -6,21 +6,17 @@ type SocialKind = "instagram" | "whatsapp";
 interface SocialLinkProps {
   kind: SocialKind;
   href: string;
-  label: string;
+  label?: string;
   value: string;
   size?: "default" | "large";
 }
 
 function SocialIcon({ kind }: { kind: SocialKind }) {
   if (kind === "instagram") {
-    return (
-      <InstagramLogoIcon className="text-2xl" />
-    );
+    return <InstagramLogoIcon className="text-2xl" />;
   }
 
-  return (
-      <WhatsappLogoIcon className="text-2xl" />
-  );
+  return <WhatsappLogoIcon className="text-2xl" />;
 }
 
 export function SocialLink({
@@ -52,7 +48,7 @@ export function SocialLink({
         className={
           size === "large"
             ? "font-medium text-[var(--color-text-muted)] group-hover:text-[var(--color-text)]"
-            : "text-[var(--color-text-muted)]"
+            : "text-[var(--color-text-muted)] -ml-3"
         }
       >
         {value}

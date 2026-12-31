@@ -1,12 +1,10 @@
 export interface Photo {
   id: string;
   src: string;
-  alt: string;
   width: number;
   height: number;
   title?: string;
   year?: number;
-  location?: string;
   blurDataURL?: string;
 }
 
@@ -23,12 +21,10 @@ export interface WorksData {
 
 export interface Highlight {
   label: string;
-  value: string;
 }
 
 export interface Portrait {
   src: string;
-  alt: string;
   width: number;
   height: number;
 }

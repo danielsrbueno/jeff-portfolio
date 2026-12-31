@@ -28,7 +28,7 @@ export default function AboutPage() {
         <div className="md:sticky md:top-8 md:self-start">
           <Image
             src={site.about.portrait.src}
-            alt={site.about.portrait.alt}
+            alt=""
             width={site.about.portrait.width}
             height={site.about.portrait.height}
             priority
@@ -40,7 +40,7 @@ export default function AboutPage() {
 
       <AnimatedContent delay={0.2} duration={1.2} className="space-y-8">
         <header className="space-y-4">
-          <h1 className="font-display text-4xl leading-tight tracking-tight md:text-5xl">
+          <h1 className="font-display text-4xl leading-tight tracking-tight md:text-5xl italic font-semibold">
             {site.about.headline}
           </h1>
         </header>
@@ -57,8 +57,8 @@ export default function AboutPage() {
               <dt className="text-sm uppercase tracking-[0.1em] text-[var(--color-text-muted)]">
                 {highlight.label}
               </dt>
-              <dd className="font-display text-3xl text-[var(--color-text)]">
-                {highlight.value}
+              <dd className="font-display text-3xl text-[var(--color-text)] italic font-semibold pl-4">
+                {(new Date().getFullYear() - 2025).toString().padStart(2, "0")}
               </dd>
             </div>
           ))}
@@ -66,7 +66,7 @@ export default function AboutPage() {
 
         <p className="pt-2 text-[var(--color-text-muted)]">
           Para conversar sobre ensaios, projetos editoriais ou cobertura de
-          eventos, visite a pagina de contato.
+          eventos, visite a página de contato.
         </p>
         <Link
           href="/contato"

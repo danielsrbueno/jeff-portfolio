@@ -34,12 +34,12 @@ export default function ContactPage() {
     <section className="mx-auto max-w-4xl space-y-8">
       <AnimatedContent duration={1.2}>
         <header className="space-y-3">
-          <h1 className="font-display text-4xl tracking-tight md:text-5xl">
+          <h1 className="font-display text-4xl tracking-tight md:text-5xl italic font-semibold">
             Contato
           </h1>
           <p className="max-w-2xl text-lg leading-relaxed text-[var(--color-text-muted)]">
-            Escolha o canal que ficar mais facil. Eu respondo por Instagram ou
-            WhatsApp.
+            Escolha o canal que for mais fácil para você. Respondo pelo
+            Instagram ou pelo WhatsApp.
           </p>
         </header>
       </AnimatedContent>

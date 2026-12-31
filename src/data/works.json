@@ -8,25 +8,18 @@
         {
           "id": "retratos-01",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659620/IMG_8796.jpg",
-          "alt": "Mulher sentada perto da janela com luz lateral suave",
           "width": 1600,
-          "height": 1067,
-          "year": 2025,
-          "location": "Sao Paulo, SP"
+          "height": 1067
         },
         {
           "id": "retratos-02",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659621/IMG_8955.jpg",
-          "alt": "Homem de perfil com fundo escuro e olhar para baixo",
           "width": 1067,
-          "height": 1600,
-          "year": 2024,
-          "location": "Santos, SP"
+          "height": 1600
         },
         {
           "id": "retratos-03",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9591.jpg",
-          "alt": "Close no rosto com sombras de folhas no rosto",
           "width": 1400,
           "height": 1400,
           "title": "Luz de tarde"
@@ -34,26 +27,20 @@
         {
           "id": "retratos-04",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659621/IMG_8927.jpg",
-          "alt": "Casal abracado diante de parede clara",
           "width": 1600,
-          "height": 1067,
-          "year": 2023,
-          "location": "Campinas, SP"
+          "height": 1067
         },
         {
           "id": "retratos-05",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9700.jpg",
-          "alt": "Retrato vertical de adolescente em rua vazia",
           "width": 1067,
           "height": 1600
         },
         {
           "id": "retratos-06",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659622/IMG_9771.jpg",
-          "alt": "Pessoa com camisa branca olhando direto para a camera",
           "width": 1400,
-          "height": 1400,
-          "year": 2025
+          "height": 1400
         }
       ]
     },
@@ -65,23 +52,18 @@
         {
           "id": "urbano-01",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659209/IMG_9780.jpg",
-          "alt": "Avenida com carros passando sob viaduto ao entardecer",
           "width": 1600,
-          "height": 1067,
-          "location": "Rio de Janeiro, RJ"
+          "height": 1067
         },
         {
           "id": "urbano-02",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9781.jpg",
-          "alt": "Predios altos vistos de baixo com ceu entre as fachadas",
           "width": 1067,
-          "height": 1600,
-          "year": 2024
+          "height": 1600
         },
         {
           "id": "urbano-03",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9797.jpg",
-          "alt": "Faixa de pedestres vazia com reflexo de chuva no asfalto",
           "width": 1400,
           "height": 1400,
           "title": "Depois da chuva"
@@ -89,45 +71,37 @@
         {
           "id": "urbano-04",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9783.jpg",
-          "alt": "Onibus vermelho cruzando esquina com pessoas no ponto",
           "width": 1600,
           "height": 1067
         },
         {
           "id": "urbano-05",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9791.jpg",
-          "alt": "Placa de neon refletida em vitrine de loja fechada",
           "width": 1400,
-          "height": 1400,
-          "year": 2023
+          "height": 1400
         },
         {
           "id": "urbano-06",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798659210/IMG_9793.jpg",
-          "alt": "Placa de neon refletida em vitrine de loja fechada",
           "width": 1400,
-          "height": 1400,
-          "year": 2023
+          "height": 1400
         }
       ]
     },
     {
       "id": "casamento",
       "title": "Casamento",
-      "description": "Texturas orgânicas, vento e luz em paisagens abertas.",
+      "description": "Cerimônias íntimas e celebrações reais registradas com sensibilidade e foco nas emoções.",
       "photos": [
         {
           "id": "casamento-01",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/IMG_9751.jpg",
-          "alt": "Montanhas ao fundo com neblina leve no amanhecer",
           "width": 1600,
-          "height": 1067,
-          "location": "Serra da Mantiqueira"
+          "height": 1067
         },
         {
           "id": "casamento-02",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_f20c0b27.jpg",
-          "alt": "Tronco de arvore com musgo em floresta umida",
           "width": 1067,
           "height": 1600,
           "title": "Verde fechado"
@@ -135,64 +109,52 @@
         {
           "id": "casamento-03",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_83323dda.jpg",
-          "alt": "Pedras molhadas com agua correndo em riacho raso",
           "width": 1400,
-          "height": 1400,
-          "year": 2025
+          "height": 1400
         },
         {
           "id": "casamento-04",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798658895/image_ecbfa631.jpg",
-          "alt": "Campo aberto com capim alto iluminado pelo sol baixo",
           "width": 1600,
           "height": 1067
         }
       ]
     },
     {
-      "id": "esportes",
-      "title": "Esportes",
-      "description": "Recortes de estrada, encontro e descoberta em diferentes lugares.",
+      "id": "esporte",
+      "title": "Esporte",
+      "description": "Intensidade, movimento e energia em registros esportivos que contam cada disputa.",
       "photos": [
         {
-          "id": "viagens-01",
+          "id": "esporte-01",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_8007.jpg",
-          "alt": "Estrada longa cortando planicie seca com ceu amplo",
           "width": 1600,
-          "height": 1067,
-          "year": 2022
+          "height": 1067
         },
         {
-          "id": "viagens-02",
+          "id": "esporte-02",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660004/IMG_7805.jpg",
-          "alt": "Jovem com mochila parada em plataforma de trem",
           "width": 1067,
-          "height": 1600,
-          "location": "Lisboa"
+          "height": 1600
         },
         {
-          "id": "viagens-03",
+          "id": "esporte-03",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660004/IMG_7947.jpg",
-          "alt": "Mesa de cafe com mapa dobrado e caderno aberto",
           "width": 1400,
           "height": 1400,
           "title": "Intervalo"
         },
         {
-          "id": "viagens-04",
+          "id": "esporte-04",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_7957.jpg",
-          "alt": "Barcos pequenos ancorados em porto ao final do dia",
           "width": 1600,
-          "height": 1067,
-          "location": "Paraty, RJ"
+          "height": 1067
         },
         {
-          "id": "viagens-05",
+          "id": "esporte-05",
           "src": "https://res.cloudinary.com/dhanssgkj/image/upload/v1798660005/IMG_7959.jpg",
-          "alt": "Rua estreita de pedra com fachadas antigas e janelas abertas",
           "width": 1067,
-          "height": 1600,
-          "year": 2021
+          "height": 1600
         }
       ]
     }
