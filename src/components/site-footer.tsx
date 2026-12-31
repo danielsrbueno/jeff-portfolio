@@ -6,6 +6,7 @@ import {
   formatWhatsAppNumber,
 } from "@/lib/links";
 import type { SiteData } from "@/types/portfolio";
+import Link from "next/link";
 
 interface SiteFooterProps {
   site: SiteData;
@@ -35,6 +36,9 @@ export function SiteFooter({ site }: SiteFooterProps) {
           © {year} {site.name}
         </p>
       </div>
+      <p className="text-[var(--color-text-muted)]/50 text-xs text-center pb-4 font-mono">
+        Desenvolvido por <Link href={"https://danbueno.com"} className="font-semibold underline hover:text-[var(--color-text-muted)] transition-all ease-in-out" target="_blank">Daniel Bueno</Link>
+      </p>
     </footer>
   );
 }
