@@ -38,7 +38,8 @@ export default function ContactPage() {
             Contato
           </h1>
           <p className="max-w-2xl text-lg leading-relaxed text-[var(--color-text-muted)]">
-            Escolha o canal que for mais fácil para você. Respondo pelo Instagram ou pelo WhatsApp.
+            Escolha o canal que for mais fácil para você. Respondo pelo
+            Instagram ou pelo WhatsApp.
           </p>
         </header>
       </AnimatedContent>

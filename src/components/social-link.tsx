@@ -13,14 +13,10 @@ interface SocialLinkProps {
 
 function SocialIcon({ kind }: { kind: SocialKind }) {
   if (kind === "instagram") {
-    return (
-      <InstagramLogoIcon className="text-2xl" />
-    );
+    return <InstagramLogoIcon className="text-2xl" />;
   }
 
-  return (
-      <WhatsappLogoIcon className="text-2xl" />
-  );
+  return <WhatsappLogoIcon className="text-2xl" />;
 }
 
 export function SocialLink({

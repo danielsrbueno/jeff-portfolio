@@ -19,7 +19,13 @@ export function SiteHeader() {
             href="/"
             className="font-display text-2xl leading-none tracking-tight text-[var(--color-text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent)] italic"
           >
-              <Image className="max-h-16 max-w-16" src={"signature/abbreviation.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>    
+            <Image
+              className="max-h-16 max-w-16"
+              src={"signature/abbreviation.svg"}
+              alt="Assinatura Jefferson Bueno"
+              width={1600}
+              height={1860}
+            ></Image>
           </Link>
 
           <nav aria-label="Menu principal" className="hidden md:block">
