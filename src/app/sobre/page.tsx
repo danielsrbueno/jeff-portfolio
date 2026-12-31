@@ -57,8 +57,8 @@ export default function AboutPage() {
               <dt className="text-sm uppercase tracking-[0.1em] text-[var(--color-text-muted)]">
                 {highlight.label}
               </dt>
-              <dd className="font-display text-3xl text-[var(--color-text)]">
-                {highlight.value}
+              <dd className="font-display text-3xl text-[var(--color-text)] italic font-semibold pl-4">
+                {(new Date().getFullYear() - 2025).toString().padStart(2, "0")}
               </dd>
             </div>
           ))}
@@ -66,7 +66,7 @@ export default function AboutPage() {
 
         <p className="pt-2 text-[var(--color-text-muted)]">
           Para conversar sobre ensaios, projetos editoriais ou cobertura de
-          eventos, visite a pagina de contato.
+          eventos, visite a página de contato.
         </p>
         <Link
           href="/contato"
