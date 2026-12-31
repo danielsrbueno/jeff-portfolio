@@ -12,7 +12,7 @@ export function PhotoGrid({ collection, priorityCount = 0 }: PhotoGridProps) {
       <header className="mb-6">
         <h2
           id={`${collection.id}-title`}
-          className="font-display text-3xl tracking-tight text-[var(--color-text)] md:text-4xl"
+          className="font-display text-3xl tracking-tight text-[var(--color-text)] md:text-4xl italic font-semibold" 
         >
           {collection.title}
         </h2>
