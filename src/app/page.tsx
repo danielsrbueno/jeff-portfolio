@@ -53,7 +53,7 @@ export default function Home() {
       </div>
       <AnimatedContent
         duration={1.2}
-        className="max-w-md space-y-6 absolute top-[80dvh] left-8 md:top-[60dvh] md:left-32"
+        className="max-w-md space-y-6 absolute top-[60dvh] left-8 md:left-12 xl:left-48"
       >
         <h1 className="font-display leading-tight tracking-tight text-[var(--color-text)]">
           <Image className="max-h-20 max-w-sm" src={"signature/completed.svg"} alt="Assinatura Jefferson Bueno" width={1600} height={1860}></Image>   
